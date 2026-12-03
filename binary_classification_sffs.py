@@ -11,7 +11,7 @@ from collections import Counter
 from mlxtend.feature_selection import SequentialFeatureSelector as SFS
 
 # ================== Change directory ==================
-os.chdir(r"C:/Users/HP/Desktop/BCICIV_2a_gdf")
+os.chdir(r"path/to/BCICIV_2a_gdf")  # set this to your local dataset folder
 
 # ================== Event IDs (4 classes) ==================
 event_id = {
