@@ -10,15 +10,17 @@ Graduation project at King Saud University (team project, supervised by Dr. Sofi
 - Evaluate per subject (A01-A09) with accuracy, confusion matrix and class distribution.
 
 ## Files
-- `Binary Classification SFFS.txt`: pairwise binary classifiers (CSP + SFFS + LDA) combined by three-level majority voting.
-- `One-Class Classifier -Rulefit.txt`: one-class classifiers with RuleFit-based CSP feature selection.
-- `One-Class Classifier-SFSS.txt`: one-class classifiers with SFFS feature selection.
+- `binary_classification_sffs.py`: pairwise binary classifiers (CSP + SFFS + LDA) combined by three-level majority voting.
+- `one_class_rulefit.py`: one-class classifiers with RuleFit-based CSP feature selection.
+- `one_class_sffs.py`: one-class classifiers with SFFS feature selection.
 
 ## Requirements
 Python 3, `mne`, `numpy`, `scikit-learn`, `mlxtend`, and `imodels` (for RuleFit).
 
-## Dataset
-BCI Competition IV, Dataset 2a (not included). Download it from the official competition page and set the dataset folder path at the top of each script (`os.chdir(...)`).
+## Run
+1. Download BCI Competition IV, Dataset 2a (GDF files, not included) from the official competition page.
+2. Set the dataset folder in the `os.chdir(...)` line near the top of each script.
+3. Run a script, for example `python binary_classification_sffs.py`.
 
 ## Notes
 - This is an academic project and was evaluated offline on recorded data only.
