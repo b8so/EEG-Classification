@@ -18,7 +18,7 @@ except Exception:
 
 
 # ================== Change directory ==================
-os.chdir(r'C:\Users\SQ\Desktop\497path\BCICIV_2a_gdf')
+os.chdir(r"path/to/BCICIV_2a_gdf")  # set this to your local dataset folder
 
 # ================== Event IDs (4 classes) ==================
 event_id = {
